@@ -1,0 +1,303 @@
+{
+  "departments": [
+    {
+      "id": "E7ihroIXALdoURMzIv1Vm",
+      "name": "综合部",
+      "approverEmployeeId": "tleahWOdoGfhFSJGNC7LR"
+    },
+    {
+      "id": "zYSnaXZzsF1GPnRRDBw-E",
+      "name": "财务部",
+      "approverEmployeeId": "tleahWOdoGfhFSJGNC7LR"
+    },
+    {
+      "id": "T-uSadlK_8sqiIiT-V8gR",
+      "name": "领导",
+      "approverEmployeeId": "tleahWOdoGfhFSJGNC7LR"
+    },
+    {
+      "id": "lqtinftJwdVgvY3scZ49r",
+      "name": "市场部",
+      "approverEmployeeId": "tleahWOdoGfhFSJGNC7LR"
+    },
+    {
+      "id": "gOMUq1UTB6YuNs_VFJn0W",
+      "name": "人事部",
+      "approverEmployeeId": "tleahWOdoGfhFSJGNC7LR"
+    }
+  ],
+  "employees": [
+    {
+      "id": "tleahWOdoGfhFSJGNC7LR",
+      "empNo": "A0001",
+      "name": "管理员",
+      "rosterStatus": "在册",
+      "postStatus": "在岗",
+      "isRehire": false,
+      "idCard": "",
+      "gender": "未知",
+      "ethnicity": "",
+      "maritalStatus": "",
+      "politicalStatus": "",
+      "mobile": "",
+      "joinDate": "",
+      "education": "",
+      "major": "",
+      "departmentId": "E7ihroIXALdoURMzIv1Vm",
+      "jobTitle": "系统管理员",
+      "position": "",
+      "createdAt": "2026-05-14T06:52:49.095Z",
+      "updatedAt": "2026-05-14T06:52:49.095Z",
+      "role": "admin",
+      "passwordHash": "$2b$10$jpHFgqMPGwiaLr1NWBNrwuDKkqVOgw2GWWgH.85rx7xL/5bB7CELy"
+    },
+    {
+      "id": "UGxKpfP1bGP_MES9HTi4D",
+      "empNo": "U555612EN",
+      "name": "HR",
+      "mobile": "13070555612",
+      "idCard": "111111111111001",
+      "role": "hr",
+      "rosterStatus": "在册",
+      "postStatus": "在岗",
+      "isRehire": false,
+      "gender": "女",
+      "ethnicity": "满族",
+      "maritalStatus": "已婚",
+      "politicalStatus": "中共党员",
+      "education": "本科",
+      "major": "人力资源管理",
+      "passwordHash": "$2b$10$4PXCfEopSZ1p./q.hFJLoOx.0TEhqDs6m40o0WKtc.XAQK0K9N8te",
+      "createdAt": "2026-05-15T07:02:22.742Z",
+      "updatedAt": "2026-05-15T07:16:02.230Z"
+    },
+    {
+      "id": "tcE9xEBC-wcerizPN7NNM",
+      "empNo": "U111111VR",
+      "name": "YG",
+      "mobile": "11111111111",
+      "idCard": "121212112121112",
+      "role": "employee",
+      "rosterStatus": "在册",
+      "postStatus": "在岗",
+      "isRehire": false,
+      "passwordHash": "$2b$10$UuW6ojh.gR89Ff9VTBT7uuzxlhw/uzKgI4QQkTlpw45/lzUqBlLuq",
+      "createdAt": "2026-05-15T09:07:47.054Z",
+      "updatedAt": "2026-05-21T02:22:54.795Z",
+      "gender": "男",
+      "ethnicity": "汉族",
+      "maritalStatus": "未婚",
+      "politicalStatus": "群众",
+      "education": "大专",
+      "major": "市政"
+    },
+    {
+      "id": "FuHtjRTbM5VSTEj5up-9T",
+      "empNo": "U222222IQ",
+      "name": "王刚",
+      "mobile": "22222222222",
+      "idCard": "133131313131313",
+      "role": "manager",
+      "rosterStatus": "在册",
+      "postStatus": "在岗",
+      "isRehire": false,
+      "gender": "男",
+      "ethnicity": "汉族",
+      "maritalStatus": "已婚",
+      "politicalStatus": "群众",
+      "education": "本科",
+      "major": "土木工程",
+      "passwordHash": "$2b$10$MYpSu7mUL0FUO4Vy3qLg2.DVa.25wE8U4bdL8xzw8MRXbjV541GCu",
+      "createdAt": "2026-05-18T01:55:35.452Z",
+      "updatedAt": "2026-05-18T02:00:56.769Z"
+    },
+    {
+      "id": "g0O7NDLb-nUd6sAgnt2dA",
+      "empNo": "U000000HJ",
+      "name": "老板",
+      "mobile": "00000000000",
+      "idCard": "000000000000000",
+      "role": "boss",
+      "rosterStatus": "在册",
+      "postStatus": "在岗",
+      "isRehire": false,
+      "gender": "男",
+      "ethnicity": "汉族",
+      "maritalStatus": "已婚",
+      "politicalStatus": "中共党员",
+      "education": "硕士",
+      "major": "工程管理",
+      "passwordHash": "$2b$10$.ijMXNxp7kDGSkjnPQ00XOhKMkmB51CNSfVMPWyikYXm/FTShWf22",
+      "createdAt": "2026-05-18T02:28:53.789Z",
+      "updatedAt": "2026-05-18T02:29:56.921Z"
+    }
+  ],
+  "employeeCertificates": [
+    {
+      "id": "cert-1",
+      "employeeId": "tcE9xEBC-wcerizPN7NNM",
+      "category": "注册类",
+      "type": "一级建造师",
+      "number": "建123456789",
+      "issueDate": "2024-01-01",
+      "expireDate": "2027-01-01",
+      "createdAt": "2026-05-15T10:00:00.000Z"
+    }
+  ],
+  "employeeChanges": [
+    {
+      "id": "kkRRFGp2M4RI16IeNISLg",
+      "employeeId": "UGxKpfP1bGP_MES9HTi4D",
+      "type": "入职",
+      "effectiveDate": "2026-05-15",
+      "detail": {
+        "remark": "用户自助注册"
+      },
+      "createdAt": "2026-05-15T07:02:22.742Z"
+    },
+    {
+      "id": "Js_NEdkGxN-WdOYKL1ITq",
+      "employeeId": "tcE9xEBC-wcerizPN7NNM",
+      "type": "入职",
+      "effectiveDate": "2026-05-15",
+      "detail": {
+        "remark": "用户自助注册"
+      },
+      "createdAt": "2026-05-15T09:07:47.054Z"
+    },
+    {
+      "id": "ghCgDdy4Av56ZJRW9zvCV",
+      "employeeId": "FuHtjRTbM5VSTEj5up-9T",
+      "type": "入职",
+      "effectiveDate": "2026-05-18",
+      "detail": {
+        "remark": "用户自助注册"
+      },
+      "createdAt": "2026-05-18T01:55:35.452Z"
+    },
+    {
+      "id": "NgNhkOhJypZz-5xNb1Sfd",
+      "employeeId": "g0O7NDLb-nUd6sAgnt2dA",
+      "type": "入职",
+      "effectiveDate": "2026-05-18",
+      "detail": {
+        "remark": "用户自助注册"
+      },
+      "createdAt": "2026-05-18T02:28:53.789Z"
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-1",
+      "name": "某市办公楼建设项目",
+      "projectType": "房建",
+      "costWan": 5000,
+      "stage": "施工中",
+      "projectManager": "FuHtjRTbM5VSTEj5up-9T",
+      "participantIds": [
+        "tcE9xEBC-wcerizPN7NNM",
+        "FuHtjRTbM5VSTEj5up-9T"
+      ],
+      "createdAt": "2026-05-15T10:00:00.000Z",
+      "updatedAt": "2026-05-18T02:57:02.643Z",
+      "tracker": "U222222IQ"
+    }
+  ],
+  "projectAttachments": [],
+  "companyLicenses": [],
+  "uploadTokens": [],
+  "workflowDefinitions": [
+    {
+      "code": "LEAVE_APPROVAL",
+      "name": "请假审批",
+      "steps": [
+        {
+          "name": "项目经理审批",
+          "role": "manager"
+        },
+        {
+          "name": "人事审批",
+          "role": "hr"
+        },
+        {
+          "name": "董事长审批",
+          "role": "boss"
+        }
+      ],
+      "createdAt": "2026-05-21T10:00:00.000Z"
+    },
+    {
+      "code": "BID_APPLICATION",
+      "name": "投标申请审批",
+      "steps": [
+        {
+          "name": "市场部审批",
+          "departmentId": "lqtinftJwdVgvY3scZ49r"
+        },
+        {
+          "name": "财务部审批",
+          "departmentId": "zYSnaXZzsF1GPnRRDBw-E"
+        },
+        {
+          "name": "领导审批",
+          "departmentId": "T-uSadlK_8sqiIiT-V8gR"
+        }
+      ],
+      "createdAt": "2026-05-14T06:52:49.095Z"
+    },
+    {
+      "code": "LICENSE_BORROW",
+      "name": "证照借出审批",
+      "steps": [
+        {
+          "name": "综合部审批",
+          "departmentId": "E7ihroIXALdoURMzIv1Vm"
+        },
+        {
+          "name": "领导审批",
+          "departmentId": "T-uSadlK_8sqiIiT-V8gR"
+        }
+      ],
+      "createdAt": "2026-05-14T06:52:49.095Z"
+    },
+    {
+      "code": "EXPENSE_REIMBURSE",
+      "name": "费用报销审批",
+      "steps": [
+        {
+          "name": "综合部审批",
+          "departmentId": "E7ihroIXALdoURMzIv1Vm"
+        },
+        {
+          "name": "财务部审批",
+          "departmentId": "zYSnaXZzsF1GPnRRDBw-E"
+        },
+        {
+          "name": "领导审批",
+          "departmentId": "T-uSadlK_8sqiIiT-V8gR"
+        }
+      ],
+      "createdAt": "2026-05-14T06:52:49.095Z"
+    }
+  ],
+  "workflowInstances": [],
+  "workflowTasks": [],
+  "messages": [],
+  "bids": [
+    {
+      "id": "bid-1",
+      "projectId": "proj-1",
+      "requesterId": "tcE9xEBC-wcerizPN7NNM",
+      "name": "某市办公楼建设项目投标",
+      "data": {
+        "bidPrice": 4800,
+        "status": "已提交"
+      },
+      "createdAt": "2026-05-15T10:00:00.000Z",
+      "updatedAt": "2026-05-15T10:00:00.000Z"
+    }
+  ],
+  "companyLicenseBorrows": [],
+  "notices": [],
+  "leaveRequests": []
+}
